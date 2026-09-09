@@ -50,8 +50,8 @@ GitHub Profile: https://github.com/Shreyanshdubey007
 Hangman Repository: https://github.com/Shreyanshdubey007/Hangman-Game.git
 LinkedIn: https://www.linkedin.com/in/shreyansh-dubey-4ab479375
 
-GitHub Repository URL: ADD AFTER CREATING THE REPOSITORY
-Live GitHub Pages URL: ADD AFTER ENABLING GITHUB PAGES
+GitHub Repository URL: https://github.com/Shreyanshdubey007/Personal-Portfolio-Website
+Live GitHub Pages URL: https://shreyanshdubey007.github.io/Personal-Portfolio-Website/
 
 8. RESPONSIVENESS
 The site uses responsive CSS Grid layouts and a mobile breakpoint. On smaller screens, multi-column sections stack vertically and the desktop navigation changes to a collapsible mobile menu.
