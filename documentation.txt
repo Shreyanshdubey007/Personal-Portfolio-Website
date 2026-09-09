@@ -1,0 +1,57 @@
+PERSONAL PORTFOLIO WEBSITE - DOCUMENTATION
+==========================================
+
+1. STUDENT DETAILS
+Name: Shreyansh Dubey
+Roll Number: 590024664
+Batch: 4
+Course: B.Tech CSE
+Date: 09 September 2026
+
+2. TEMPLATE / STARTING POINT
+The website was built from scratch using HTML, CSS and JavaScript. No pre-built website template was used. AI-assisted boilerplate and UI/code generation were used as permitted by the assignment.
+
+3. AI TOOLS USED
+ChatGPT (OpenAI): Used to help plan the portfolio structure, generate and refine HTML/CSS/JavaScript, create the responsive dark-futuristic visual design, and prepare this documentation.
+
+4. EXACT PROMPTS USED
+Initial request:
+"Make a working portfolio website according to this pdf, and ask what information you need"
+
+After providing personal details, project information, links, avatar, and design preference:
+"ok, go"
+
+Design preference supplied to the AI:
+"dark futuristic, minimal professional"
+
+The AI was also supplied with the assignment PDF and the student's portfolio content so the generated website could follow the required sections and documentation criteria.
+
+5. METHOD / APPROACH
+Step 1: Read the assignment and identified the mandatory sections: navigation, hero, about, projects, contact and footer.
+Step 2: Collected student information, skills, project details, social links and avatar.
+Step 3: Built semantic index.html with anchor navigation and all required portfolio content.
+Step 4: Created style.css with a dark futuristic theme, responsive layouts, cards, typography, hover effects and mobile breakpoints.
+Step 5: Added script.js for the mobile menu, header behavior, reveal-on-scroll animation and automatic copyright year.
+Step 6: Added three project cards: Hangman Game in C, Quiz App with Leaderboard, and a sample TaskFlow productivity dashboard concept.
+Step 7: Added contact links for email, GitHub and LinkedIn.
+Step 8: Added a Download Documentation button in the footer that downloads this documentation.txt file.
+Step 9: Prepared the project so index.html is at the repository root and can be hosted with GitHub Pages.
+Step 10: Test the website on desktop and mobile widths, verify links, then publish to GitHub Pages.
+
+6. PROJECT STRUCTURE
+index.html             - Main portfolio page
+style.css              - Responsive visual styling
+script.js              - Interactivity
+assets/avatar.jpg      - Portfolio avatar
+documentation.txt      - Build documentation downloaded from the footer
+
+7. LINKS
+GitHub Profile: https://github.com/Shreyanshdubey007
+Hangman Repository: https://github.com/Shreyanshdubey007/Hangman-Game.git
+LinkedIn: https://www.linkedin.com/in/shreyansh-dubey-4ab479375
+
+GitHub Repository URL: ADD AFTER CREATING THE REPOSITORY
+Live GitHub Pages URL: ADD AFTER ENABLING GITHUB PAGES
+
+8. RESPONSIVENESS
+The site uses responsive CSS Grid layouts and a mobile breakpoint. On smaller screens, multi-column sections stack vertically and the desktop navigation changes to a collapsible mobile menu.
